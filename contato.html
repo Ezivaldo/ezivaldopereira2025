@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Ezivaldo Pereira</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0078ff, #00c6ff);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .contact-container {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 25px;
+      color: #fff;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+    }
+
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder {
+      color: #eee;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      box-shadow: 0 0 10px #00c6ff;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #00ff88;
+      border: none;
+      border-radius: 10px;
+      color: #003333;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #00ffaa;
+    }
+
+    .socials {
+      margin-top: 25px;
+      text-align: center;
+    }
+
+    .socials a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      color: #00ffcc;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 13px;
+      color: #ddd;
+    }
+  </style>
+</head>
+<body>
+  <div class="contact-container">
+    <h2>Entre em Contato</h2>
+
+    <form class="contact-form" id="whatsappForm">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="email" id="email" placeholder="Seu email" required>
+      <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+      <button type="submit">Enviar no WhatsApp</button>
+    </form>
+
+    <div class="socials">
+      <a href="https://www.tiktok.com/@ezivaldodevcode" target="_blank">TikTok</a> |
+      <a href="https://www.linkedin.com/in/ezivaldo-pereira" target="_blank">LinkedIn</a> |
+      <a href="https://wa.me/244945817916" target="_blank">WhatsApp Eziwill by Smith</a>
+    </div>
+
+    <footer>
+      © 2025 Ezivaldo Pereira • Portfólio Profissional
+    </footer>
+  </div>
+
+  <script>
+    // Quando o formulário for enviado, envia a mensagem no WhatsApp
+    document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const mensagem = document.getElementById('mensagem').value.trim();
+
+      if (nome === "" || email === "" || mensagem === "") {
+        alert("Por favor, preencha todos os campos antes de enviar.");
+        return;
+      }
+
+      const numero = "244945817916"; // Teu número WhatsApp
+      const texto = `👋 Olá, sou ${nome}!%0A📧 Email: ${email}%0A💬 Mensagem: ${mensagem}`;
+      const link = `https://wa.me/${numero}?text=${texto}`;
+
+      window.open(link, "_blank");
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"poppins", sans-sarif;
+}
+header, section{
+    width: 70%;
+    background:#3f1719;
+    color:#fff;
+    height: 100vh;
+}
+a:hover{
+background-color: blue;
+}
+nav{
+display: flex;
+align-items:center;
+justify-content:space-between;
+padding:2% 6%;
+}
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+span{
+    color:red;
+}
+.cercle{
+    position: relative;
+    width: 350px;
+    height: 350px;
+    right: 40px;
+    background: linear-gradient(380deg,#fcfcfc,#000);
+    border-radius:50%;
+    margin-left: 107%;
+    margin-top: -30%;
+    box-shadow: 0 0 90px #03fdf9, 0 0 40px #03fdf9;
+}
+.cercle span{
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    background: #000641;
+    border-radius: 50%;
+    margin-left: 10px;
+    top: 15px;
+    left: 3px;
+    bottom: 15px;
+    overflow: hidden;
+}
+.cercle span img{
+    position: absolute;
+    width: 130%;
+    height: 120%;
+    z-index: 2;
+}
+.navbar ul li a{
+text-decoration:none;
+color:#fff;
+font-size:18px;
+transition:0.5s;
+}
+.navbar ul li a:hover{
+    color:red;
+}
+.text{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    padding-top:90px;
+}
+.text h1{
+    font-size:50px;
+}
+#sida{
+    display:inline-block;
+    padding:20px 40px;
+    margin-top:50px;
+    background: linear-gradient(to right,#fc04a9,#03fdf9);
+    text-decoration:none;
+    color:yellow;
+    border-radius: 50px;
+    width: 500px;
+}
+#sida:hover{
+    color: red;
+    background-color: red;
+}
+main section h1{
+    padding-top: 100%;
+}
